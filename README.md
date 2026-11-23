@@ -2,10 +2,10 @@
 
 Neo Turf Masters (Neo Geo MVS/AES) with **Scotland added as a 5th course**, all four original courses kept, plus a **9-cheat trainer**.
 
-**Download:** [v1.0 release](https://github.com/theenemy-thd/NeoTurfMastersPlus/releases/tag/v1.0). Patches only, no ROMs.
+**Download:** [version 2 release](https://github.com/theenemy-thd/NeoTurfMastersPlus/releases/tag/v2.0) (latest). Patches only, no ROMs. Version 1 is still on the [v1.0 release](https://github.com/theenemy-thd/NeoTurfMastersPlus/releases/tag/v1.0).
 
-- `NeoTurfMastersPlus+9H.TREX._neo_patch.zip`: BPS patch for the .neo file (NeoSD, MiSTer, Geolith).
-- `NeoTurfMastersPlus+9H.TREX._MAME_patch.zip`: BPS patches for the MAME `turfmast` ROM set (makes the `turfsco` set), plus a MAME software list entry.
+- `NeoTurfMastersPlus+9H.TREX._v2_neo_patch.zip`: BPS patch for the .neo file (NeoSD, MiSTer, Geolith).
+- `NeoTurfMastersPlus+9H.TREX._v2_MAME_patch.zip`: BPS patches for the MAME `turfmast` ROM set (makes the `turfsco` set), plus a MAME software list entry.
 
 Each zip has a README with the base hashes and steps.
 
@@ -18,8 +18,9 @@ Each zip has a README with the base hashes and steps.
 - **High scores:** MVS saves to backup RAM as normal. AES now saves high scores and course records to the memory card and loads them at power-on.
 - **Double Yardage** game option from the CD version. It isn't a cheat, so scores still save, in their own tables.
 - **Trainer menu** with 9 cheats: play all 18 holes, no wind, perfect power, easy putting (no green break), always perfect putt power, auto aim putts, no penalty strokes (OB and water), free play, start hole (A = next, B = previous; skipped holes count as par). High scores are not saved while any cheat is on.
+- **PLUS title screen (version 2):** an animated green "PLUS" logo (a "+" on the Japanese title), a spoken "plus" after the title voice, and with Double Yardage on, a bouncing "DOUBLE YARDAGE!" badge and a "Double Yardage" voice.
 
-**Compatible and tested on NeoSD.** Also runs on MiSTer, Geolith and MAME.
+**Compatible and tested on NeoSD** (version 1). Also runs on MiSTer, Geolith and MAME. Version 2 only changes the title screen and has been tested in MAME.
 
 ## Screenshots
 
